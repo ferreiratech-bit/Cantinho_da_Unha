@@ -1,0 +1,146 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+header {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                    url("../src/img/nails_PNG11.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 250px;
+  background-color: rgb(15, 32, 88);
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+header nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+}
+
+header h1, header nav {
+  margin: 0;
+  padding: 0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.galeria, .parceiros {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.galeria img, .parceiros img {
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  object-position: center;
+  /* ADICIONADO PARA O EFEITO DE HOVER */
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+/* EFEITO DE HOVER NAS IMAGENS */
+.galeria img:hover, .parceiros img:hover {
+  transform: scale(1.05); /* Leve zoom */
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2); /* Sombra mais intensa */
+}
+
+
+#contato a {
+  display: inline-block;
+  background-color: #25D366;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+footer {
+  background-color: #eee;
+  text-align: center;
+  padding: 20px;
+}
+header {
+  position: relative;
+}
+
+header {
+  position: relative;
+}
+
+.logo-direita {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  width: 80px; /* ajuste conforme necessário */
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  section, .galeria, .parceiros {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+
+  .galeria, .parceiros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  .galeria img, .parceiros img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  header {
+    min-height: 600px;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+@media (min-width: 992px) {
+  header h1 {
+    font-size: 3.5em;
+  }
+
+  header nav ul li a {
+    font-size: 1.2em;
+  }
+}
